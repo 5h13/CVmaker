@@ -1,5 +1,5 @@
 // 5H13 CV Maker Service Worker
-const CACHE_NAME = 'fiveh13-cv-maker-v2';
+const CACHE_NAME = 'fiveh13-cv-maker-v4';
 const ASSETS_TO_CACHE = [
   './',
   'index.html',
